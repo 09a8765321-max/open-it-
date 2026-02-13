@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikkah Wishes for My Wife</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background 1s ease;
+            color: white;
+            text-align: center;
+        }
+        .page {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            padding: 20px;
+        }
+        .page.active {
+            display: flex;
+        }
+        #page1 {
+            background: linear-gradient(45deg, black, gold);
+        }
+        #page1 h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        #page1 h2 {
+            font-size: 2em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            margin: 10px 0;
+        }
+        #page1 p {
+            font-size: 1.5em;
+            max-width: 600px;
+        }
+        #page2 {
+            background: red;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50%" font-size="50" fill="pink">❤️</text></svg>');
+            background-repeat: repeat;
+            background-size: 50px 50px;
+        }
+        #page2 h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        #page2 p {
+            font-size: 1.5em;
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.8);
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        #page3 {
+            background: black;
+            position: relative;
+            overflow: hidden;
+        }
+        #page3 h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.5);
+            z-index: 10;
+            position: relative;
+        }
+        .firework {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+            animation: burst 2s infinite;
+        }
+        @keyframes burst {
+            0% { transform: scale(0); opacity: 1; }
+            50% { transform: scale(1.5); opacity: 0.8; }
+            100% { transform: scale(0); opacity: 0; }
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            background: gold;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: white;
+        }
+    </style>
+</head>
+<body>
+    <div id="page1" class="page active">
+        <h1>Happy Nikkah!</h1>
+        <h2>12th February 2026</h2>
+        <p>My dearest wife, on this beautiful day of our Nikkah, I wish you a lifetime of love, happiness, and joy. May our union be blessed with endless blessings and togetherness. You are my everything, and I promise to cherish you forever.</p>
+        <button id="nextToPage2">Next</button>
+    </div>
+    <div id="page2" class="page">
+        <h1>My Love Note</h1>
+        <p>From the moment I met you, I knew you were the one. Your smile lights up my world, your laughter is my favorite melody, and your love is my greatest treasure. I love you more than words can express, and I can't wait to build our future together. You are my heart, my soul, and my forever.</p>
+        <button id="nextToPage3">Next</button>
+    </div>
+    <div id="page3" class="page">
+        <h1>Congratulations!</h1>
+        <p>May your life be filled with fireworks of joy and celebration!</p>
+        <!-- Firework elements -->
+        <div class="firework" style="left: 10%; top: 20%; animation-delay: 0s;"></div>
+        <div class="firework" style="left: 30%; top: 40%; animation-delay: 0.5s;"></div>
+        <div class="firework" style="left: 50%; top: 60%; animation-delay: 1s;"></div>
+        <div class="firework" style="left: 70%; top: 30%; animation-delay: 1.5s;"></div>
+        <div class="firework" style="left: 90%; top: 50%; animation-delay: 2s;"></div>
+        <div class="firework" style="left: 20%; top: 70%; animation-delay: 0.2s;"></div>
+        <div class="firework" style="left: 60%; top: 10%; animation-delay: 0.8s;"></div>
+        <div class="firework" style="left: 80%; top: 80%; animation-delay: 1.2s;"></div>
+    </div>
+
+    <script>
+        const page1 = document.getElementById('page1');
+        const page2 = document.getElementById('page2');
+        const page3 = document.getElementById('page3');
+        const nextToPage2 = document.getElementById('nextToPage2');
+        const nextToPage3 = document.getElementById('nextToPage3');
+
+        nextToPage2.addEventListener('click', () => {
+            page1.classList.remove('active');
+            page2.classList.add('active');
+        });
+
+        nextToPage3.addEventListener('click', () => {
+            page2.classList.remove('active');
+            page3.classList.add('active');
+        });
+    </script>
+</body>
+</html>
